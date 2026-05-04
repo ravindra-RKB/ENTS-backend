@@ -1,3 +1,37 @@
+[project]
+name = "ents-backend"
+version = "0.1.0"
+requires-python = ">=3.8"
+dependencies = [
+    "sqlalchemy",
+    "alembic",
+    "psycopg2-binary",
+    "tqdm",
+    "Flask",
+    "Flask-RESTful",
+    "flask_cors",
+    "Flask-SocketIO",
+    "gunicorn",
+    "marshmallow",
+    "flask_marshmallow",
+    "marshmallow_sqlalchemy",
+    "flask_sqlalchemy",
+    "Flask-Migrate",
+    "python-dateutil",
+    "pandas",
+    "Authlib",
+    "flask-bcrypt",
+    "flask-session",
+    "redis",
+    "PyJWT",
+    "Requests",
+    "google-auth",
+    "ents==2.3.5",
+    "gevent",
+    "eventlet",
+    "celery[redis,gevent,sqlalchemy,sqs]",
+]
+
 [tool.ruff]
 # Enable the pycodestyle (`E`) and Pyflakes (`F`) rules by default.
 # Unlike Flake8, Ruff doesn't enable pycodestyle warnings (`W`) or
